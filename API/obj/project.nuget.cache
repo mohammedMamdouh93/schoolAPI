@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "dKm4FYC3uJQ=",
+  "success": true,
+  "projectFilePath": "F:\\school-api\\API\\API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\momamdouh\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\momamdouh\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}

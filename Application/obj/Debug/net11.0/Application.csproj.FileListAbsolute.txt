@@ -1,0 +1,15 @@
+F:\school-api\Application\bin\Debug\net11.0\Application.deps.json
+F:\school-api\Application\bin\Debug\net11.0\Application.dll
+F:\school-api\Application\bin\Debug\net11.0\Application.pdb
+F:\school-api\Application\bin\Debug\net11.0\Domain.dll
+F:\school-api\Application\bin\Debug\net11.0\Domain.pdb
+F:\school-api\Application\obj\Debug\net11.0\Application.csproj.AssemblyReference.cache
+F:\school-api\Application\obj\Debug\net11.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\school-api\Application\obj\Debug\net11.0\Application.AssemblyInfoInputs.cache
+F:\school-api\Application\obj\Debug\net11.0\Application.AssemblyInfo.cs
+F:\school-api\Application\obj\Debug\net11.0\Application.csproj.CoreCompileInputs.cache
+F:\school-api\Application\obj\Debug\net11.0\Applicat.44B5EDA2.Up2Date
+F:\school-api\Application\obj\Debug\net11.0\Application.dll
+F:\school-api\Application\obj\Debug\net11.0\refint\Application.dll
+F:\school-api\Application\obj\Debug\net11.0\Application.pdb
+F:\school-api\Application\obj\Debug\net11.0\ref\Application.dll
